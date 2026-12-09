@@ -1,16 +1,29 @@
-## Hi there 👋
+# Craig Thomas
 
-<!--
-**tinybigideas/tinybigideas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer in South Wales. 16+ years building web applications, AI automation and data-heavy SaaS.
 
-Here are some ideas to get you started:
+I run [tinyBIGideas](https://tinybigideas.com), a small software company that helps local businesses in Cardiff, Newport and the surrounding area spend less time on repetitive work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: https://tinybigideas.com/craig-thomas
+- LinkedIn: https://linkedin.com/in/tinybigideas
+- X: https://x.com/tinybigideas
+- Email: craig@tinybigideas.com
+
+## What I work with
+
+TypeScript, JavaScript, Angular, Vue and Nuxt, React, Node, GraphQL, AWS serverless, and AI pipelines.
+
+## Open source
+
+- [jGravity](https://github.com/tinybigideas/jGravity): a jQuery plugin that brings gravity to your page.
+
+
+
+
+
+
+
+
+
+
+
